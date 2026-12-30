@@ -162,7 +162,7 @@ $$I_{\text{Taylor}}(c) = \left| W_c \cdot \frac{\partial \mathcal{L}}{\partial W
 
 ### 5.1 Stage 1: Individual Benchmarking & Ranking
 Each method prunes the unpruned teacher model from 4,029,413 parameters down to $\le 90,000$ parameters in 20% steps with 1 epoch of KD fine-tuning between steps. Upon reaching budget, 10 epochs of ranking fine-tuning are conducted. The top 3 techniques are selected based on validation accuracy:
-$$\text{Top3} = \operatorname{argtop3}_{m \in \text{Methods}} \left(\text{ValAcc}(m)\right)$$
+
 
 ### 5.2 Stage 2: Combination Strategies
 
