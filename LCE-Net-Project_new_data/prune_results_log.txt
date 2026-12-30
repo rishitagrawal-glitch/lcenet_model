@@ -1,0 +1,770 @@
+Using device: cuda (NVIDIA GeForce RTX 3050 6GB Laptop GPU)
+split=group: train=2152 val=462 test=462 classes=['Bacteria', 'Fungi', 'Healthy', 'Nematode', 'Pest', 'Phytopthora', 'Virus']
+teacher: params=4,029,413  val=0.8398  test=0.8355
+
+=== single:magnitude ===
+  [single:magnitude] round 1: ratio 0.106 -> 3,299,304 params
+    [single:magnitude r1] epoch 1/1 loss=0.973 val_acc=0.7403
+  [single:magnitude] round 2: ratio 0.106 -> 2,709,183 params
+    [single:magnitude r2] epoch 1/1 loss=1.349 val_acc=0.6970
+  [single:magnitude] round 3: ratio 0.106 -> 2,229,911 params
+    [single:magnitude r3] epoch 1/1 loss=1.066 val_acc=0.6515
+  [single:magnitude] round 4: ratio 0.106 -> 1,838,759 params
+    [single:magnitude r4] epoch 1/1 loss=1.921 val_acc=0.6061
+  [single:magnitude] round 5: ratio 0.106 -> 1,519,080 params
+    [single:magnitude r5] epoch 1/1 loss=1.530 val_acc=0.6494
+  [single:magnitude] round 6: ratio 0.106 -> 1,261,134 params
+    [single:magnitude r6] epoch 1/1 loss=1.771 val_acc=0.5996
+  [single:magnitude] round 7: ratio 0.106 -> 1,046,508 params
+    [single:magnitude r7] epoch 1/1 loss=1.664 val_acc=0.5563
+  [single:magnitude] round 8: ratio 0.106 -> 871,933 params
+    [single:magnitude r8] epoch 1/1 loss=1.654 val_acc=0.5238
+  [single:magnitude] round 9: ratio 0.106 -> 732,244 params
+    [single:magnitude r9] epoch 1/1 loss=2.587 val_acc=0.5519
+  [single:magnitude] round 10: ratio 0.106 -> 612,854 params
+    [single:magnitude r10] epoch 1/1 loss=2.540 val_acc=0.4610
+  [single:magnitude] round 11: ratio 0.106 -> 514,654 params
+    [single:magnitude r11] epoch 1/1 loss=2.697 val_acc=0.4177
+  [single:magnitude] round 12: ratio 0.106 -> 432,197 params
+    [single:magnitude r12] epoch 1/1 loss=1.847 val_acc=0.4307
+  [single:magnitude] round 13: ratio 0.106 -> 367,405 params
+    [single:magnitude r13] epoch 1/1 loss=2.294 val_acc=0.4026
+  [single:magnitude] round 14: ratio 0.106 -> 312,023 params
+    [single:magnitude r14] epoch 1/1 loss=2.700 val_acc=0.3636
+  [single:magnitude] round 15: ratio 0.106 -> 266,171 params
+    [single:magnitude r15] epoch 1/1 loss=2.395 val_acc=0.4004
+  [single:magnitude] round 16: ratio 0.106 -> 227,998 params
+    [single:magnitude r16] epoch 1/1 loss=2.021 val_acc=0.3831
+  [single:magnitude] round 17: ratio 0.106 -> 196,697 params
+    [single:magnitude r17] epoch 1/1 loss=2.524 val_acc=0.3550
+  [single:magnitude] round 18: ratio 0.106 -> 169,536 params
+    [single:magnitude r18] epoch 1/1 loss=2.666 val_acc=0.3377
+  [single:magnitude] round 19: ratio 0.106 -> 146,062 params
+    [single:magnitude r19] epoch 1/1 loss=2.288 val_acc=0.3571
+  [single:magnitude] round 20: ratio 0.106 -> 126,654 params
+    [single:magnitude r20] epoch 1/1 loss=3.016 val_acc=0.3593
+  [single:magnitude] round 21: ratio 0.106 -> 110,511 params
+    [single:magnitude r21] epoch 1/1 loss=2.342 val_acc=0.2814
+  [single:magnitude] round 22: ratio 0.161 -> 89,524 params
+    [single:magnitude r22] epoch 1/1 loss=2.911 val_acc=0.3117
+    [single:magnitude ft] epoch 1/10 loss=2.586 val_acc=0.3312 <- best
+    [single:magnitude ft] epoch 2/10 loss=2.386 val_acc=0.2922
+    [single:magnitude ft] epoch 3/10 loss=2.535 val_acc=0.2554
+    [single:magnitude ft] epoch 4/10 loss=2.148 val_acc=0.3420 <- best
+    [single:magnitude ft] epoch 5/10 loss=2.835 val_acc=0.3290
+    [single:magnitude ft] epoch 6/10 loss=2.561 val_acc=0.3593 <- best
+    [single:magnitude ft] epoch 7/10 loss=2.522 val_acc=0.3074
+    [single:magnitude ft] epoch 8/10 loss=2.363 val_acc=0.3939 <- best
+    [single:magnitude ft] epoch 9/10 loss=2.502 val_acc=0.3745
+    [single:magnitude ft] epoch 10/10 loss=2.337 val_acc=0.3788
+    [single:magnitude ft] Reloaded best checkpoint from training (val_acc=0.3939)
+  -> single:magnitude: params=89,524  val=0.3939  test=0.3571
+
+=== single:hrank ===
+  [single:hrank] round 1: ratio 0.106 -> 3,299,304 params
+    [single:hrank r1] epoch 1/1 loss=0.780 val_acc=0.7987
+  [single:hrank] round 2: ratio 0.106 -> 2,709,183 params
+    [single:hrank r2] epoch 1/1 loss=1.633 val_acc=0.6732
+  [single:hrank] round 3: ratio 0.106 -> 2,229,911 params
+    [single:hrank r3] epoch 1/1 loss=1.565 val_acc=0.6104
+  [single:hrank] round 4: ratio 0.106 -> 1,838,759 params
+    [single:hrank r4] epoch 1/1 loss=1.538 val_acc=0.6039
+  [single:hrank] round 5: ratio 0.106 -> 1,519,080 params
+    [single:hrank r5] epoch 1/1 loss=1.720 val_acc=0.5736
+  [single:hrank] round 6: ratio 0.106 -> 1,261,134 params
+[2026-11-14 12:17:25] starting prune_pipeline.py (attempt 1)
+Using device: cuda (NVIDIA GeForce RTX 3050 6GB Laptop GPU)
+split=group: train=2152 val=462 test=462 classes=['Bacteria', 'Fungi', 'Healthy', 'Nematode', 'Pest', 'Phytopthora', 'Virus']
+teacher: params=4,029,413  val=0.8398  test=0.8355
+[skip] single:magnitude: already done (params=89,524 val=0.3939)
+
+=== single:hrank ===
+  [single:hrank] round 1: ratio 0.106 -> 3,299,304 params
+    [single:hrank r1] epoch 1/1 loss=0.779 val_acc=0.7987
+  [single:hrank] round 2: ratio 0.106 -> 2,709,183 params
+    [single:hrank r2] epoch 1/1 loss=1.387 val_acc=0.7294
+  [single:hrank] round 3: ratio 0.106 -> 2,229,911 params
+    [single:hrank r3] epoch 1/1 loss=1.715 val_acc=0.6580
+  [single:hrank] round 4: ratio 0.106 -> 1,838,759 params
+    [single:hrank r4] epoch 1/1 loss=1.443 val_acc=0.5779
+  [single:hrank] round 5: ratio 0.106 -> 1,519,080 params
+    [single:hrank r5] epoch 1/1 loss=1.886 val_acc=0.5346
+  [single:hrank] round 6: ratio 0.106 -> 1,261,134 params
+    [single:hrank r6] epoch 1/1 loss=1.817 val_acc=0.5173
+  [single:hrank] round 7: ratio 0.106 -> 1,046,508 params
+    [single:hrank r7] epoch 1/1 loss=2.176 val_acc=0.4913
+  [single:hrank] round 8: ratio 0.106 -> 871,933 params
+    [single:hrank r8] epoch 1/1 loss=2.063 val_acc=0.4545
+  [single:hrank] round 9: ratio 0.106 -> 732,244 params
+    [single:hrank r9] epoch 1/1 loss=1.860 val_acc=0.4459
+  [single:hrank] round 10: ratio 0.106 -> 612,854 params
+    [single:hrank r10] epoch 1/1 loss=1.925 val_acc=0.4416
+  [single:hrank] round 11: ratio 0.106 -> 514,654 params
+    [single:hrank r11] epoch 1/1 loss=2.173 val_acc=0.4329
+  [single:hrank] round 12: ratio 0.106 -> 432,197 params
+    [single:hrank r12] epoch 1/1 loss=2.211 val_acc=0.3983
+  [single:hrank] round 13: ratio 0.106 -> 367,405 params
+    [single:hrank r13] epoch 1/1 loss=2.466 val_acc=0.4134
+  [single:hrank] round 14: ratio 0.106 -> 312,023 params
+    [single:hrank r14] epoch 1/1 loss=2.351 val_acc=0.3485
+  [single:hrank] round 15: ratio 0.106 -> 266,171 params
+    [single:hrank r15] epoch 1/1 loss=2.187 val_acc=0.3918
+  [single:hrank] round 16: ratio 0.106 -> 227,998 params
+    [single:hrank r16] epoch 1/1 loss=2.400 val_acc=0.3874
+  [single:hrank] round 17: ratio 0.106 -> 196,697 params
+    [single:hrank r17] epoch 1/1 loss=2.504 val_acc=0.3139
+  [single:hrank] round 18: ratio 0.106 -> 169,536 params
+    [single:hrank r18] epoch 1/1 loss=2.368 val_acc=0.3095
+  [single:hrank] round 19: ratio 0.106 -> 146,062 params
+    [single:hrank r19] epoch 1/1 loss=2.158 val_acc=0.3398
+  [single:hrank] round 20: ratio 0.106 -> 126,654 params
+    [single:hrank r20] epoch 1/1 loss=2.747 val_acc=0.3463
+  [single:hrank] round 21: ratio 0.106 -> 110,511 params
+    [single:hrank r21] epoch 1/1 loss=2.780 val_acc=0.3463
+  [single:hrank] round 22: ratio 0.161 -> 89,524 params
+    [single:hrank r22] epoch 1/1 loss=2.214 val_acc=0.3550
+    [single:hrank ft] epoch 1/10 loss=2.429 val_acc=0.3680 <- best
+    [single:hrank ft] epoch 2/10 loss=2.105 val_acc=0.3420
+    [single:hrank ft] epoch 3/10 loss=2.650 val_acc=0.3680
+    [single:hrank ft] epoch 4/10 loss=2.666 val_acc=0.2619
+    [single:hrank ft] epoch 5/10 loss=2.136 val_acc=0.4242 <- best
+    [single:hrank ft] epoch 6/10 loss=2.340 val_acc=0.4026
+    [single:hrank ft] epoch 7/10 loss=2.759 val_acc=0.4091
+    [single:hrank ft] epoch 8/10 loss=2.228 val_acc=0.4113
+    [single:hrank ft] epoch 9/10 loss=2.360 val_acc=0.4481 <- best
+    [single:hrank ft] epoch 10/10 loss=1.784 val_acc=0.4502 <- best
+    [single:hrank ft] Reloaded best checkpoint from training (val_acc=0.4502)
+  -> single:hrank: params=89,524  val=0.4502  test=0.4048
+
+=== single:activation ===
+  [single:activation] round 1: ratio 0.106 -> 3,299,304 params
+    [single:activation r1] epoch 1/1 loss=0.762 val_acc=0.7489
+  [single:activation] round 2: ratio 0.106 -> 2,709,183 params
+    [single:activation r2] epoch 1/1 loss=1.320 val_acc=0.7273
+  [single:activation] round 3: ratio 0.106 -> 2,229,911 params
+    [single:activation r3] epoch 1/1 loss=1.363 val_acc=0.7208
+  [single:activation] round 4: ratio 0.106 -> 1,838,759 params
+    [single:activation r4] epoch 1/1 loss=1.051 val_acc=0.6688
+  [single:activation] round 5: ratio 0.106 -> 1,519,080 params
+    [single:activation r5] epoch 1/1 loss=1.320 val_acc=0.6429
+  [single:activation] round 6: ratio 0.106 -> 1,261,134 params
+    [single:activation r6] epoch 1/1 loss=1.338 val_acc=0.6320
+  [single:activation] round 7: ratio 0.106 -> 1,046,508 params
+    [single:activation r7] epoch 1/1 loss=2.074 val_acc=0.5714
+  [single:activation] round 8: ratio 0.106 -> 871,933 params
+    [single:activation r8] epoch 1/1 loss=1.659 val_acc=0.5022
+  [single:activation] round 9: ratio 0.106 -> 732,244 params
+    [single:activation r9] epoch 1/1 loss=1.872 val_acc=0.4719
+  [single:activation] round 10: ratio 0.106 -> 612,854 params
+    [single:activation r10] epoch 1/1 loss=1.726 val_acc=0.4567
+  [single:activation] round 11: ratio 0.106 -> 514,654 params
+    [single:activation r11] epoch 1/1 loss=2.178 val_acc=0.4372
+  [single:activation] round 12: ratio 0.106 -> 432,197 params
+    [single:activation r12] epoch 1/1 loss=2.357 val_acc=0.3983
+  [single:activation] round 13: ratio 0.106 -> 367,405 params
+    [single:activation r13] epoch 1/1 loss=2.229 val_acc=0.3939
+  [single:activation] round 14: ratio 0.106 -> 312,023 params
+    [single:activation r14] epoch 1/1 loss=2.502 val_acc=0.2879
+  [single:activation] round 15: ratio 0.106 -> 266,171 params
+    [single:activation r15] epoch 1/1 loss=2.265 val_acc=0.4221
+  [single:activation] round 16: ratio 0.106 -> 227,998 params
+    [single:activation r16] epoch 1/1 loss=2.078 val_acc=0.3853
+  [single:activation] round 17: ratio 0.106 -> 196,697 params
+    [single:activation r17] epoch 1/1 loss=2.290 val_acc=0.4221
+  [single:activation] round 18: ratio 0.106 -> 169,536 params
+    [single:activation r18] epoch 1/1 loss=1.944 val_acc=0.3615
+  [single:activation] round 19: ratio 0.106 -> 146,062 params
+    [single:activation r19] epoch 1/1 loss=1.860 val_acc=0.4286
+  [single:activation] round 20: ratio 0.106 -> 126,654 params
+    [single:activation r20] epoch 1/1 loss=2.467 val_acc=0.3939
+  [single:activation] round 21: ratio 0.106 -> 110,511 params
+    [single:activation r21] epoch 1/1 loss=2.697 val_acc=0.3983
+  [single:activation] round 22: ratio 0.161 -> 89,524 params
+    [single:activation r22] epoch 1/1 loss=2.324 val_acc=0.3874
+    [single:activation ft] epoch 1/10 loss=2.311 val_acc=0.3333 <- best
+    [single:activation ft] epoch 2/10 loss=1.912 val_acc=0.3810 <- best
+    [single:activation ft] epoch 3/10 loss=2.592 val_acc=0.2684
+    [single:activation ft] epoch 4/10 loss=2.540 val_acc=0.4113 <- best
+    [single:activation ft] epoch 5/10 loss=1.900 val_acc=0.4156 <- best
+    [single:activation ft] epoch 6/10 loss=2.146 val_acc=0.4091
+    [single:activation ft] epoch 7/10 loss=2.440 val_acc=0.4394 <- best
+    [single:activation ft] epoch 8/10 loss=2.125 val_acc=0.5195 <- best
+    [single:activation ft] epoch 9/10 loss=2.068 val_acc=0.4848
+    [single:activation ft] epoch 10/10 loss=1.697 val_acc=0.5022
+    [single:activation ft] Reloaded best checkpoint from training (val_acc=0.5195)
+  -> single:activation: params=89,524  val=0.5195  test=0.4978
+
+=== single:lamp ===
+  [single:lamp] round 1: ratio 0.157 -> 3,207,399 params
+    [single:lamp r1] epoch 1/1 loss=0.534 val_acc=0.8333
+  [single:lamp] round 2: ratio 0.161 -> 2,552,231 params
+    [single:lamp r2] epoch 1/1 loss=0.793 val_acc=0.8182
+  [single:lamp] round 3: ratio 0.161 -> 2,038,155 params
+    [single:lamp r3] epoch 1/1 loss=0.520 val_acc=0.8290
+  [single:lamp] round 4: ratio 0.161 -> 1,622,093 params
+    [single:lamp r4] epoch 1/1 loss=0.812 val_acc=0.8095
+  [single:lamp] round 5: ratio 0.153 -> 1,296,024 params
+    [single:lamp r5] epoch 1/1 loss=0.776 val_acc=0.8247
+  [single:lamp] round 6: ratio 0.153 -> 1,033,698 params
+    [single:lamp r6] epoch 1/1 loss=0.641 val_acc=0.8247
+  [single:lamp] round 7: ratio 0.145 -> 826,346 params
+    [single:lamp r7] epoch 1/1 loss=1.196 val_acc=0.8030
+  [single:lamp] round 8: ratio 0.119 -> 661,032 params
+    [single:lamp r8] epoch 1/1 loss=1.053 val_acc=0.7879
+  [single:lamp] round 9: ratio 0.122 -> 526,172 params
+    [single:lamp r9] epoch 1/1 loss=1.714 val_acc=0.7229
+  [single:lamp] round 10: ratio 0.119 -> 420,198 params
+    [single:lamp r10] epoch 1/1 loss=1.638 val_acc=0.6472
+  [single:lamp] round 11: ratio 0.115 -> 335,520 params
+    [single:lamp r11] epoch 1/1 loss=1.746 val_acc=0.6602
+  [single:lamp] round 12: ratio 0.115 -> 267,547 params
+    [single:lamp r12] epoch 1/1 loss=1.198 val_acc=0.6407
+  [single:lamp] round 13: ratio 0.115 -> 213,526 params
+    [single:lamp r13] epoch 1/1 loss=1.725 val_acc=0.5541
+  [single:lamp] round 14: ratio 0.122 -> 169,431 params
+    [single:lamp r14] epoch 1/1 loss=2.503 val_acc=0.4675
+  [single:lamp] round 15: ratio 0.126 -> 134,379 params
+    [single:lamp r15] epoch 1/1 loss=1.961 val_acc=0.4589
+  [single:lamp] round 16: ratio 0.138 -> 107,058 params
+    [single:lamp r16] epoch 1/1 loss=2.068 val_acc=0.3939
+  [single:lamp] round 17: ratio 0.111 -> 89,993 params
+    [single:lamp r17] epoch 1/1 loss=2.342 val_acc=0.4459
+    [single:lamp ft] epoch 1/10 loss=2.403 val_acc=0.4502 <- best
+    [single:lamp ft] epoch 2/10 loss=2.095 val_acc=0.4069
+    [single:lamp ft] epoch 3/10 loss=2.571 val_acc=0.4524 <- best
+    [single:lamp ft] epoch 4/10 loss=1.892 val_acc=0.4459
+    [single:lamp ft] epoch 5/10 loss=2.231 val_acc=0.4870 <- best
+    [single:lamp ft] epoch 6/10 loss=1.753 val_acc=0.5238 <- best
+    [single:lamp ft] epoch 7/10 loss=1.412 val_acc=0.4870
+    [single:lamp ft] epoch 8/10 loss=1.775 val_acc=0.5303 <- best
+    [single:lamp ft] epoch 9/10 loss=1.899 val_acc=0.5606 <- best
+    [single:lamp ft] epoch 10/10 loss=1.705 val_acc=0.5693 <- best
+    [single:lamp ft] Reloaded best checkpoint from training (val_acc=0.5693)
+  -> single:lamp: params=89,993  val=0.5693  test=0.5736
+
+=== single:taylor ===
+  [single:taylor] round 1: ratio 0.106 -> 3,299,304 params
+    [single:taylor r1] epoch 1/1 loss=0.647 val_acc=0.7987
+  [single:taylor] round 2: ratio 0.106 -> 2,709,183 params
+    [single:taylor r2] epoch 1/1 loss=0.734 val_acc=0.8268
+  [single:taylor] round 3: ratio 0.106 -> 2,229,911 params
+    [single:taylor r3] epoch 1/1 loss=1.394 val_acc=0.6948
+  [single:taylor] round 4: ratio 0.106 -> 1,838,759 params
+    [single:taylor r4] epoch 1/1 loss=1.474 val_acc=0.7208
+  [single:taylor] round 5: ratio 0.106 -> 1,519,080 params
+    [single:taylor r5] epoch 1/1 loss=0.958 val_acc=0.7532
+  [single:taylor] round 6: ratio 0.106 -> 1,261,134 params
+    [single:taylor r6] epoch 1/1 loss=1.004 val_acc=0.6775
+  [single:taylor] round 7: ratio 0.106 -> 1,046,508 params
+    [single:taylor r7] epoch 1/1 loss=1.768 val_acc=0.6342
+  [single:taylor] round 8: ratio 0.106 -> 871,933 params
+    [single:taylor r8] epoch 1/1 loss=1.339 val_acc=0.6429
+  [single:taylor] round 9: ratio 0.106 -> 732,244 params
+    [single:taylor r9] epoch 1/1 loss=1.650 val_acc=0.6623
+  [single:taylor] round 10: ratio 0.106 -> 612,854 params
+    [single:taylor r10] epoch 1/1 loss=1.759 val_acc=0.5628
+  [single:taylor] round 11: ratio 0.106 -> 514,654 params
+    [single:taylor r11] epoch 1/1 loss=2.495 val_acc=0.4416
+  [single:taylor] round 12: ratio 0.106 -> 432,197 params
+    [single:taylor r12] epoch 1/1 loss=2.340 val_acc=0.4394
+  [single:taylor] round 13: ratio 0.106 -> 367,405 params
+    [single:taylor r13] epoch 1/1 loss=2.024 val_acc=0.4437
+  [single:taylor] round 14: ratio 0.106 -> 312,023 params
+    [single:taylor r14] epoch 1/1 loss=2.695 val_acc=0.3723
+  [single:taylor] round 15: ratio 0.106 -> 266,171 params
+    [single:taylor r15] epoch 1/1 loss=2.776 val_acc=0.4004
+  [single:taylor] round 16: ratio 0.106 -> 227,998 params
+    [single:taylor r16] epoch 1/1 loss=2.547 val_acc=0.3918
+  [single:taylor] round 17: ratio 0.106 -> 196,697 params
+    [single:taylor r17] epoch 1/1 loss=2.480 val_acc=0.3831
+  [single:taylor] round 18: ratio 0.106 -> 169,536 params
+    [single:taylor r18] epoch 1/1 loss=2.670 val_acc=0.3355
+  [single:taylor] round 19: ratio 0.106 -> 146,062 params
+    [single:taylor r19] epoch 1/1 loss=2.427 val_acc=0.3377
+  [single:taylor] round 20: ratio 0.106 -> 126,654 params
+    [single:taylor r20] epoch 1/1 loss=2.250 val_acc=0.3485
+  [single:taylor] round 21: ratio 0.106 -> 110,511 params
+    [single:taylor r21] epoch 1/1 loss=2.319 val_acc=0.3658
+  [single:taylor] round 22: ratio 0.161 -> 89,524 params
+    [single:taylor r22] epoch 1/1 loss=1.820 val_acc=0.1212
+    [single:taylor ft] epoch 1/10 loss=2.365 val_acc=0.2143 <- best
+    [single:taylor ft] epoch 2/10 loss=2.365 val_acc=0.2987 <- best
+    [single:taylor ft] epoch 3/10 loss=2.376 val_acc=0.3528 <- best
+    [single:taylor ft] epoch 4/10 loss=2.053 val_acc=0.3312
+    [single:taylor ft] epoch 5/10 loss=1.956 val_acc=0.3961 <- best
+    [single:taylor ft] epoch 6/10 loss=2.513 val_acc=0.3810
+    [single:taylor ft] epoch 7/10 loss=2.162 val_acc=0.4286 <- best
+    [single:taylor ft] epoch 8/10 loss=1.826 val_acc=0.4351 <- best
+    [single:taylor ft] epoch 9/10 loss=2.118 val_acc=0.4416 <- best
+    [single:taylor ft] epoch 10/10 loss=2.223 val_acc=0.4459 <- best
+    [single:taylor ft] Reloaded best checkpoint from training (val_acc=0.4459)
+  -> single:taylor: params=89,524  val=0.4459  test=0.4156
+
+Top 3 by validation accuracy: ['lamp', 'activation', 'hrank']
+
+=== seq:lamp>activation>hrank ===
+  [seq:lamp>activation>hrank] round 1: ratio 0.157 -> 3,207,399 params
+    [seq:lamp>activation>hrank r1] epoch 1/1 loss=0.535 val_acc=0.8333
+  [seq:lamp>activation>hrank] round 2: ratio 0.161 -> 2,552,231 params
+    [seq:lamp>activation>hrank r2] epoch 1/1 loss=0.789 val_acc=0.8182
+  [seq:lamp>activation>hrank] round 3: ratio 0.161 -> 2,037,979 params
+    [seq:lamp>activation>hrank r3] epoch 1/1 loss=0.522 val_acc=0.8225
+  [seq:lamp>activation>hrank] round 4: ratio 0.161 -> 1,622,093 params
+    [seq:lamp>activation>hrank r4] epoch 1/1 loss=0.809 val_acc=0.8052
+  [seq:lamp>activation>hrank] round 5: ratio 0.153 -> 1,295,783 params
+    [seq:lamp>activation>hrank r5] epoch 1/1 loss=0.751 val_acc=0.8268
+  [seq:lamp>activation>hrank] round 6: ratio 0.096 -> 1,130,355 params
+    [seq:lamp>activation>hrank r6] epoch 1/1 loss=0.613 val_acc=0.8377
+  [seq:lamp>activation>hrank] round 1: ratio 0.106 -> 921,308 params
+    [seq:lamp>activation>hrank r1] epoch 1/1 loss=0.992 val_acc=0.7706
+  [seq:lamp>activation>hrank] round 2: ratio 0.106 -> 753,542 params
+    [seq:lamp>activation>hrank r2] epoch 1/1 loss=1.031 val_acc=0.7316
+  [seq:lamp>activation>hrank] round 3: ratio 0.106 -> 617,547 params
+    [seq:lamp>activation>hrank r3] epoch 1/1 loss=1.242 val_acc=0.6797
+  [seq:lamp>activation>hrank] round 4: ratio 0.106 -> 506,095 params
+    [seq:lamp>activation>hrank r4] epoch 1/1 loss=1.413 val_acc=0.6645
+  [seq:lamp>activation>hrank] round 5: ratio 0.106 -> 415,347 params
+    [seq:lamp>activation>hrank r5] epoch 1/1 loss=1.333 val_acc=0.6429
+  [seq:lamp>activation>hrank] round 6: ratio 0.122 -> 331,362 params
+    [seq:lamp>activation>hrank r6] epoch 1/1 loss=1.847 val_acc=0.6190
+  [seq:lamp>activation>hrank] round 7: ratio 0.011 -> 319,067 params
+    [seq:lamp>activation>hrank r7] epoch 1/1 loss=1.325 val_acc=0.5758
+  [seq:lamp>activation>hrank] round 1: ratio 0.106 -> 263,848 params
+    [seq:lamp>activation>hrank r1] epoch 1/1 loss=1.760 val_acc=0.5346
+  [seq:lamp>activation>hrank] round 2: ratio 0.106 -> 219,604 params
+    [seq:lamp>activation>hrank r2] epoch 1/1 loss=2.239 val_acc=0.4545
+  [seq:lamp>activation>hrank] round 3: ratio 0.106 -> 182,615 params
+    [seq:lamp>activation>hrank r3] epoch 1/1 loss=2.599 val_acc=0.4589
+  [seq:lamp>activation>hrank] round 4: ratio 0.106 -> 152,089 params
+    [seq:lamp>activation>hrank r4] epoch 1/1 loss=2.059 val_acc=0.4307
+  [seq:lamp>activation>hrank] round 5: ratio 0.106 -> 126,016 params
+    [seq:lamp>activation>hrank r5] epoch 1/1 loss=2.153 val_acc=0.4091
+  [seq:lamp>activation>hrank] round 6: ratio 0.106 -> 105,874 params
+    [seq:lamp>activation>hrank r6] epoch 1/1 loss=2.326 val_acc=0.4113
+  [seq:lamp>activation>hrank] round 7: ratio 0.100 -> 89,917 params
+    [seq:lamp>activation>hrank r7] epoch 1/1 loss=2.624 val_acc=0.3593
+    [seq:lamp>activation>hrank ft] epoch 1/10 loss=2.322 val_acc=0.3636 <- best
+    [seq:lamp>activation>hrank ft] epoch 2/10 loss=2.054 val_acc=0.1147
+    [seq:lamp>activation>hrank ft] epoch 3/10 loss=1.994 val_acc=0.3636
+    [seq:lamp>activation>hrank ft] epoch 4/10 loss=2.321 val_acc=0.3766 <- best
+    [seq:lamp>activation>hrank ft] epoch 5/10 loss=2.138 val_acc=0.4719 <- best
+    [seq:lamp>activation>hrank ft] epoch 6/10 loss=1.674 val_acc=0.4719
+    [seq:lamp>activation>hrank ft] epoch 7/10 loss=1.992 val_acc=0.5173 <- best
+    [seq:lamp>activation>hrank ft] epoch 8/10 loss=2.015 val_acc=0.5584 <- best
+    [seq:lamp>activation>hrank ft] epoch 9/10 loss=1.909 val_acc=0.5649 <- best
+    [seq:lamp>activation>hrank ft] epoch 10/10 loss=1.724 val_acc=0.5563
+    [seq:lamp>activation>hrank ft] Reloaded best checkpoint from training (val_acc=0.5649)
+  -> seq:lamp>activation>hrank: params=89,917  val=0.5649  test=0.5476
+
+=== seq:lamp>hrank>activation ===
+  [seq:lamp>hrank>activation] round 1: ratio 0.157 -> 3,207,399 params
+    [seq:lamp>hrank>activation r1] epoch 1/1 loss=0.534 val_acc=0.8333
+  [seq:lamp>hrank>activation] round 2: ratio 0.161 -> 2,552,231 params
+    [seq:lamp>hrank>activation r2] epoch 1/1 loss=0.794 val_acc=0.8182
+  [seq:lamp>hrank>activation] round 3: ratio 0.161 -> 2,038,155 params
+    [seq:lamp>hrank>activation r3] epoch 1/1 loss=0.518 val_acc=0.8268
+  [seq:lamp>hrank>activation] round 4: ratio 0.161 -> 1,622,093 params
+    [seq:lamp>hrank>activation r4] epoch 1/1 loss=0.816 val_acc=0.8074
+  [seq:lamp>hrank>activation] round 5: ratio 0.153 -> 1,295,976 params
+    [seq:lamp>hrank>activation r5] epoch 1/1 loss=0.769 val_acc=0.8247
+  [seq:lamp>hrank>activation] round 6: ratio 0.096 -> 1,130,175 params
+    [seq:lamp>hrank>activation r6] epoch 1/1 loss=0.580 val_acc=0.8377
+  [seq:lamp>hrank>activation] round 1: ratio 0.106 -> 921,028 params
+    [seq:lamp>hrank>activation r1] epoch 1/1 loss=1.087 val_acc=0.7359
+  [seq:lamp>hrank>activation] round 2: ratio 0.106 -> 753,290 params
+    [seq:lamp>hrank>activation r2] epoch 1/1 loss=1.231 val_acc=0.6840
+  [seq:lamp>hrank>activation] round 3: ratio 0.106 -> 617,321 params
+    [seq:lamp>hrank>activation r3] epoch 1/1 loss=2.059 val_acc=0.4870
+  [seq:lamp>hrank>activation] round 4: ratio 0.106 -> 505,893 params
+    [seq:lamp>hrank>activation r4] epoch 1/1 loss=2.169 val_acc=0.5043
+  [seq:lamp>hrank>activation] round 5: ratio 0.106 -> 415,165 params
+    [seq:lamp>hrank>activation r5] epoch 1/1 loss=1.993 val_acc=0.5022
+  [seq:lamp>hrank>activation] round 6: ratio 0.122 -> 331,200 params
+    [seq:lamp>hrank>activation r6] epoch 1/1 loss=2.772 val_acc=0.4459
+  [seq:lamp>hrank>activation] round 7: ratio 0.011 -> 318,909 params
+    [seq:lamp>hrank>activation r7] epoch 1/1 loss=1.718 val_acc=0.4913
+  [seq:lamp>hrank>activation] round 1: ratio 0.106 -> 263,848 params
+    [seq:lamp>hrank>activation r1] epoch 1/1 loss=2.003 val_acc=0.4935
+  [seq:lamp>hrank>activation] round 2: ratio 0.106 -> 219,604 params
+    [seq:lamp>hrank>activation r2] epoch 1/1 loss=1.931 val_acc=0.4762
+  [seq:lamp>hrank>activation] round 3: ratio 0.106 -> 182,615 params
+    [seq:lamp>hrank>activation r3] epoch 1/1 loss=1.778 val_acc=0.4589
+  [seq:lamp>hrank>activation] round 4: ratio 0.106 -> 152,089 params
+    [seq:lamp>hrank>activation r4] epoch 1/1 loss=1.933 val_acc=0.4437
+  [seq:lamp>hrank>activation] round 5: ratio 0.106 -> 126,016 params
+    [seq:lamp>hrank>activation r5] epoch 1/1 loss=2.043 val_acc=0.4394
+  [seq:lamp>hrank>activation] round 6: ratio 0.106 -> 105,874 params
+    [seq:lamp>hrank>activation r6] epoch 1/1 loss=2.406 val_acc=0.4177
+  [seq:lamp>hrank>activation] round 7: ratio 0.100 -> 89,917 params
+    [seq:lamp>hrank>activation r7] epoch 1/1 loss=2.392 val_acc=0.4069
+    [seq:lamp>hrank>activation ft] epoch 1/10 loss=2.121 val_acc=0.4134 <- best
+    [seq:lamp>hrank>activation ft] epoch 2/10 loss=2.065 val_acc=0.3030
+    [seq:lamp>hrank>activation ft] epoch 3/10 loss=1.766 val_acc=0.4134
+    [seq:lamp>hrank>activation ft] epoch 4/10 loss=2.150 val_acc=0.3377
+    [seq:lamp>hrank>activation ft] epoch 5/10 loss=2.403 val_acc=0.4740 <- best
+    [seq:lamp>hrank>activation ft] epoch 6/10 loss=1.478 val_acc=0.4719
+    [seq:lamp>hrank>activation ft] epoch 7/10 loss=1.941 val_acc=0.4935 <- best
+    [seq:lamp>hrank>activation ft] epoch 8/10 loss=1.962 val_acc=0.5238 <- best
+    [seq:lamp>hrank>activation ft] epoch 9/10 loss=2.022 val_acc=0.5238
+    [seq:lamp>hrank>activation ft] epoch 10/10 loss=1.694 val_acc=0.5390 <- best
+    [seq:lamp>hrank>activation ft] Reloaded best checkpoint from training (val_acc=0.5390)
+  -> seq:lamp>hrank>activation: params=89,917  val=0.5390  test=0.4935
+
+=== seq:activation>lamp>hrank ===
+  [seq:activation>lamp>hrank] round 1: ratio 0.106 -> 3,299,304 params
+    [seq:activation>lamp>hrank r1] epoch 1/1 loss=0.763 val_acc=0.7489
+  [seq:activation>lamp>hrank] round 2: ratio 0.106 -> 2,709,183 params
+    [seq:activation>lamp>hrank r2] epoch 1/1 loss=1.413 val_acc=0.7273
+  [seq:activation>lamp>hrank] round 3: ratio 0.106 -> 2,229,911 params
+    [seq:activation>lamp>hrank r3] epoch 1/1 loss=1.311 val_acc=0.6883
+  [seq:activation>lamp>hrank] round 4: ratio 0.106 -> 1,838,759 params
+    [seq:activation>lamp>hrank r4] epoch 1/1 loss=1.013 val_acc=0.6429
+  [seq:activation>lamp>hrank] round 5: ratio 0.106 -> 1,519,080 params
+    [seq:activation>lamp>hrank r5] epoch 1/1 loss=1.141 val_acc=0.6558
+  [seq:activation>lamp>hrank] round 6: ratio 0.126 -> 1,212,773 params
+    [seq:activation>lamp>hrank r6] epoch 1/1 loss=1.614 val_acc=0.6082
+  [seq:activation>lamp>hrank] round 7: ratio 0.038 -> 1,131,465 params
+    [seq:activation>lamp>hrank r7] epoch 1/1 loss=2.142 val_acc=0.5519
+  [seq:activation>lamp>hrank] round 1: ratio 0.172 -> 902,096 params
+    [seq:activation>lamp>hrank r1] epoch 1/1 loss=1.693 val_acc=0.5866
+  [seq:activation>lamp>hrank] round 2: ratio 0.161 -> 718,427 params
+    [seq:activation>lamp>hrank r2] epoch 1/1 loss=1.729 val_acc=0.6017
+  [seq:activation>lamp>hrank] round 3: ratio 0.161 -> 572,215 params
+    [seq:activation>lamp>hrank r3] epoch 1/1 loss=1.241 val_acc=0.6190
+  [seq:activation>lamp>hrank] round 4: ratio 0.161 -> 457,026 params
+    [seq:activation>lamp>hrank r4] epoch 1/1 loss=1.554 val_acc=0.6234
+  [seq:activation>lamp>hrank] round 5: ratio 0.161 -> 363,981 params
+    [seq:activation>lamp>hrank r5] epoch 1/1 loss=1.681 val_acc=0.6385
+  [seq:activation>lamp>hrank] round 6: ratio 0.096 -> 318,367 params
+    [seq:activation>lamp>hrank r6] epoch 1/1 loss=1.156 val_acc=0.6342
+  [seq:activation>lamp>hrank] round 1: ratio 0.106 -> 263,605 params
+    [seq:activation>lamp>hrank r1] epoch 1/1 loss=1.925 val_acc=0.5714
+  [seq:activation>lamp>hrank] round 2: ratio 0.106 -> 219,527 params
+    [seq:activation>lamp>hrank r2] epoch 1/1 loss=2.209 val_acc=0.4957
+  [seq:activation>lamp>hrank] round 3: ratio 0.106 -> 183,182 params
+    [seq:activation>lamp>hrank r3] epoch 1/1 loss=2.273 val_acc=0.4416
+  [seq:activation>lamp>hrank] round 4: ratio 0.106 -> 152,863 params
+    [seq:activation>lamp>hrank r4] epoch 1/1 loss=2.008 val_acc=0.4329
+  [seq:activation>lamp>hrank] round 5: ratio 0.106 -> 127,474 params
+    [seq:activation>lamp>hrank r5] epoch 1/1 loss=2.192 val_acc=0.4589
+  [seq:activation>lamp>hrank] round 6: ratio 0.106 -> 107,078 params
+    [seq:activation>lamp>hrank r6] epoch 1/1 loss=2.536 val_acc=0.3961
+  [seq:activation>lamp>hrank] round 7: ratio 0.115 -> 89,949 params
+    [seq:activation>lamp>hrank r7] epoch 1/1 loss=2.841 val_acc=0.3983
+    [seq:activation>lamp>hrank ft] epoch 1/10 loss=2.290 val_acc=0.4156 <- best
+    [seq:activation>lamp>hrank ft] epoch 2/10 loss=1.918 val_acc=0.3247
+    [seq:activation>lamp>hrank ft] epoch 3/10 loss=1.998 val_acc=0.3853
+    [seq:activation>lamp>hrank ft] epoch 4/10 loss=2.264 val_acc=0.4221 <- best
+    [seq:activation>lamp>hrank ft] epoch 5/10 loss=2.102 val_acc=0.4351 <- best
+    [seq:activation>lamp>hrank ft] epoch 6/10 loss=1.695 val_acc=0.4307
+    [seq:activation>lamp>hrank ft] epoch 7/10 loss=1.887 val_acc=0.5260 <- best
+    [seq:activation>lamp>hrank ft] epoch 8/10 loss=2.267 val_acc=0.5433 <- best
+    [seq:activation>lamp>hrank ft] epoch 9/10 loss=2.134 val_acc=0.5476 <- best
+    [seq:activation>lamp>hrank ft] epoch 10/10 loss=2.019 val_acc=0.5411
+    [seq:activation>lamp>hrank ft] Reloaded best checkpoint from training (val_acc=0.5476)
+  -> seq:activation>lamp>hrank: params=89,949  val=0.5476  test=0.4740
+
+=== seq:activation>hrank>lamp ===
+  [seq:activation>hrank>lamp] round 1: ratio 0.106 -> 3,299,304 params
+    [seq:activation>hrank>lamp r1] epoch 1/1 loss=0.763 val_acc=0.7489
+  [seq:activation>hrank>lamp] round 2: ratio 0.106 -> 2,709,183 params
+    [seq:activation>hrank>lamp r2] epoch 1/1 loss=1.403 val_acc=0.7316
+  [seq:activation>hrank>lamp] round 3: ratio 0.106 -> 2,229,911 params
+    [seq:activation>hrank>lamp r3] epoch 1/1 loss=1.366 val_acc=0.7273
+  [seq:activation>hrank>lamp] round 4: ratio 0.106 -> 1,838,759 params
+    [seq:activation>hrank>lamp r4] epoch 1/1 loss=1.023 val_acc=0.6732
+  [seq:activation>hrank>lamp] round 5: ratio 0.106 -> 1,519,080 params
+    [seq:activation>hrank>lamp r5] epoch 1/1 loss=1.397 val_acc=0.6342
+  [seq:activation>hrank>lamp] round 6: ratio 0.126 -> 1,212,773 params
+    [seq:activation>hrank>lamp r6] epoch 1/1 loss=1.573 val_acc=0.6039
+  [seq:activation>hrank>lamp] round 7: ratio 0.038 -> 1,131,465 params
+    [seq:activation>hrank>lamp r7] epoch 1/1 loss=2.076 val_acc=0.5563
+  [seq:activation>hrank>lamp] round 1: ratio 0.106 -> 941,149 params
+    [seq:activation>hrank>lamp r1] epoch 1/1 loss=1.530 val_acc=0.5411
+  [seq:activation>hrank>lamp] round 2: ratio 0.106 -> 787,897 params
+    [seq:activation>hrank>lamp r2] epoch 1/1 loss=1.588 val_acc=0.5238
+  [seq:activation>hrank>lamp] round 3: ratio 0.106 -> 660,575 params
+    [seq:activation>hrank>lamp r3] epoch 1/1 loss=1.773 val_acc=0.4394
+  [seq:activation>hrank>lamp] round 4: ratio 0.106 -> 555,220 params
+    [seq:activation>hrank>lamp r4] epoch 1/1 loss=2.085 val_acc=0.4134
+  [seq:activation>hrank>lamp] round 5: ratio 0.106 -> 466,866 params
+    [seq:activation>hrank>lamp r5] epoch 1/1 loss=2.357 val_acc=0.4394
+  [seq:activation>hrank>lamp] round 6: ratio 0.106 -> 395,542 params
+    [seq:activation>hrank>lamp r6] epoch 1/1 loss=2.212 val_acc=0.4004
+  [seq:activation>hrank>lamp] round 7: ratio 0.142 -> 316,391 params
+    [seq:activation>hrank>lamp r7] epoch 1/1 loss=2.287 val_acc=0.4221
+  [seq:activation>hrank>lamp] round 1: ratio 0.191 -> 252,690 params
+    [seq:activation>hrank>lamp r1] epoch 1/1 loss=1.719 val_acc=0.4264
+  [seq:activation>hrank>lamp] round 2: ratio 0.157 -> 201,438 params
+    [seq:activation>hrank>lamp r2] epoch 1/1 loss=2.339 val_acc=0.4351
+  [seq:activation>hrank>lamp] round 3: ratio 0.161 -> 160,925 params
+    [seq:activation>hrank>lamp r3] epoch 1/1 loss=2.194 val_acc=0.4762
+  [seq:activation>hrank>lamp] round 4: ratio 0.165 -> 128,231 params
+    [seq:activation>hrank>lamp r4] epoch 1/1 loss=2.311 val_acc=0.4805
+  [seq:activation>hrank>lamp] round 5: ratio 0.161 -> 102,400 params
+    [seq:activation>hrank>lamp r5] epoch 1/1 loss=2.097 val_acc=0.4654
+  [seq:activation>hrank>lamp] round 6: ratio 0.103 -> 89,565 params
+    [seq:activation>hrank>lamp r6] epoch 1/1 loss=2.269 val_acc=0.4784
+    [seq:activation>hrank>lamp ft] epoch 1/10 loss=1.847 val_acc=0.4870 <- best
+    [seq:activation>hrank>lamp ft] epoch 2/10 loss=2.100 val_acc=0.4264
+    [seq:activation>hrank>lamp ft] epoch 3/10 loss=1.921 val_acc=0.4113
+    [seq:activation>hrank>lamp ft] epoch 4/10 loss=1.996 val_acc=0.4589
+    [seq:activation>hrank>lamp ft] epoch 5/10 loss=2.206 val_acc=0.5022 <- best
+    [seq:activation>hrank>lamp ft] epoch 6/10 loss=1.569 val_acc=0.5303 <- best
+    [seq:activation>hrank>lamp ft] epoch 7/10 loss=1.863 val_acc=0.5411 <- best
+    [seq:activation>hrank>lamp ft] epoch 8/10 loss=1.837 val_acc=0.5455 <- best
+    [seq:activation>hrank>lamp ft] epoch 9/10 loss=2.006 val_acc=0.5779 <- best
+    [seq:activation>hrank>lamp ft] epoch 10/10 loss=1.645 val_acc=0.5714
+    [seq:activation>hrank>lamp ft] Reloaded best checkpoint from training (val_acc=0.5779)
+  -> seq:activation>hrank>lamp: params=89,565  val=0.5779  test=0.5303
+
+=== seq:hrank>lamp>activation ===
+  [seq:hrank>lamp>activation] round 1: ratio 0.106 -> 3,299,304 params
+    [seq:hrank>lamp>activation r1] epoch 1/1 loss=0.780 val_acc=0.7987
+  [seq:hrank>lamp>activation] round 2: ratio 0.106 -> 2,709,183 params
+    [seq:hrank>lamp>activation r2] epoch 1/1 loss=1.385 val_acc=0.6905
+  [seq:hrank>lamp>activation] round 3: ratio 0.106 -> 2,229,911 params
+    [seq:hrank>lamp>activation r3] epoch 1/1 loss=1.698 val_acc=0.6407
+  [seq:hrank>lamp>activation] round 4: ratio 0.106 -> 1,838,759 params
+    [seq:hrank>lamp>activation r4] epoch 1/1 loss=1.325 val_acc=0.6277
+  [seq:hrank>lamp>activation] round 5: ratio 0.106 -> 1,519,080 params
+    [seq:hrank>lamp>activation r5] epoch 1/1 loss=1.729 val_acc=0.5801
+  [seq:hrank>lamp>activation] round 6: ratio 0.126 -> 1,212,773 params
+    [seq:hrank>lamp>activation r6] epoch 1/1 loss=1.761 val_acc=0.5087
+  [seq:hrank>lamp>activation] round 7: ratio 0.038 -> 1,131,465 params
+    [seq:hrank>lamp>activation r7] epoch 1/1 loss=2.152 val_acc=0.5541
+  [seq:hrank>lamp>activation] round 1: ratio 0.161 -> 899,785 params
+    [seq:hrank>lamp>activation r1] epoch 1/1 loss=1.981 val_acc=0.5758
+  [seq:hrank>lamp>activation] round 2: ratio 0.161 -> 715,851 params
+    [seq:hrank>lamp>activation r2] epoch 1/1 loss=1.598 val_acc=0.5974
+  [seq:hrank>lamp>activation] round 3: ratio 0.161 -> 572,272 params
+    [seq:hrank>lamp>activation r3] epoch 1/1 loss=1.390 val_acc=0.6147
+  [seq:hrank>lamp>activation] round 4: ratio 0.165 -> 456,034 params
+    [seq:hrank>lamp>activation r4] epoch 1/1 loss=1.248 val_acc=0.5996
+  [seq:hrank>lamp>activation] round 5: ratio 0.157 -> 364,213 params
+    [seq:hrank>lamp>activation r5] epoch 1/1 loss=1.755 val_acc=0.5801
+  [seq:hrank>lamp>activation] round 6: ratio 0.100 -> 317,681 params
+    [seq:hrank>lamp>activation r6] epoch 1/1 loss=1.222 val_acc=0.5952
+  [seq:hrank>lamp>activation] round 1: ratio 0.106 -> 262,580 params
+    [seq:hrank>lamp>activation r1] epoch 1/1 loss=2.205 val_acc=0.5346
+  [seq:hrank>lamp>activation] round 2: ratio 0.106 -> 219,073 params
+    [seq:hrank>lamp>activation r2] epoch 1/1 loss=2.123 val_acc=0.4848
+  [seq:hrank>lamp>activation] round 3: ratio 0.106 -> 182,360 params
+    [seq:hrank>lamp>activation r3] epoch 1/1 loss=2.158 val_acc=0.5043
+  [seq:hrank>lamp>activation] round 4: ratio 0.106 -> 151,967 params
+    [seq:hrank>lamp>activation r4] epoch 1/1 loss=2.137 val_acc=0.4978
+  [seq:hrank>lamp>activation] round 5: ratio 0.106 -> 126,819 params
+    [seq:hrank>lamp>activation r5] epoch 1/1 loss=1.912 val_acc=0.5043
+  [seq:hrank>lamp>activation] round 6: ratio 0.106 -> 106,429 params
+    [seq:hrank>lamp>activation r6] epoch 1/1 loss=2.091 val_acc=0.4675
+  [seq:hrank>lamp>activation] round 7: ratio 0.107 -> 89,734 params
+    [seq:hrank>lamp>activation r7] epoch 1/1 loss=2.587 val_acc=0.4416
+    [seq:hrank>lamp>activation ft] epoch 1/10 loss=2.018 val_acc=0.4416 <- best
+    [seq:hrank>lamp>activation ft] epoch 2/10 loss=1.810 val_acc=0.4069
+    [seq:hrank>lamp>activation ft] epoch 3/10 loss=1.941 val_acc=0.4091
+    [seq:hrank>lamp>activation ft] epoch 4/10 loss=2.100 val_acc=0.4307
+    [seq:hrank>lamp>activation ft] epoch 5/10 loss=2.018 val_acc=0.5173 <- best
+    [seq:hrank>lamp>activation ft] epoch 6/10 loss=1.738 val_acc=0.4740
+    [seq:hrank>lamp>activation ft] epoch 7/10 loss=1.611 val_acc=0.5000
+    [seq:hrank>lamp>activation ft] epoch 8/10 loss=1.807 val_acc=0.5411 <- best
+    [seq:hrank>lamp>activation ft] epoch 9/10 loss=1.812 val_acc=0.5693 <- best
+    [seq:hrank>lamp>activation ft] epoch 10/10 loss=1.662 val_acc=0.5693
+    [seq:hrank>lamp>activation ft] Reloaded best checkpoint from training (val_acc=0.5693)
+  -> seq:hrank>lamp>activation: params=89,734  val=0.5693  test=0.5866
+
+=== seq:hrank>activation>lamp ===
+  [seq:hrank>activation>lamp] round 1: ratio 0.106 -> 3,299,304 params
+    [seq:hrank>activation>lamp r1] epoch 1/1 loss=0.780 val_acc=0.7987
+  [seq:hrank>activation>lamp] round 2: ratio 0.106 -> 2,709,183 params
+    [seq:hrank>activation>lamp r2] epoch 1/1 loss=1.455 val_acc=0.6580
+  [seq:hrank>activation>lamp] round 3: ratio 0.106 -> 2,229,911 params
+    [seq:hrank>activation>lamp r3] epoch 1/1 loss=1.835 val_acc=0.6126
+  [seq:hrank>activation>lamp] round 4: ratio 0.106 -> 1,838,759 params
+    [seq:hrank>activation>lamp r4] epoch 1/1 loss=1.983 val_acc=0.5281
+  [seq:hrank>activation>lamp] round 5: ratio 0.106 -> 1,519,080 params
+    [seq:hrank>activation>lamp r5] epoch 1/1 loss=1.725 val_acc=0.4784
+  [seq:hrank>activation>lamp] round 6: ratio 0.126 -> 1,212,773 params
+    [seq:hrank>activation>lamp r6] epoch 1/1 loss=2.015 val_acc=0.4870
+  [seq:hrank>activation>lamp] round 7: ratio 0.038 -> 1,131,465 params
+    [seq:hrank>activation>lamp r7] epoch 1/1 loss=2.385 val_acc=0.4719
+  [seq:hrank>activation>lamp] round 1: ratio 0.106 -> 941,149 params
+    [seq:hrank>activation>lamp r1] epoch 1/1 loss=1.821 val_acc=0.5043
+  [seq:hrank>activation>lamp] round 2: ratio 0.106 -> 787,897 params
+    [seq:hrank>activation>lamp r2] epoch 1/1 loss=1.914 val_acc=0.5000
+  [seq:hrank>activation>lamp] round 3: ratio 0.106 -> 660,575 params
+    [seq:hrank>activation>lamp r3] epoch 1/1 loss=1.972 val_acc=0.5108
+  [seq:hrank>activation>lamp] round 4: ratio 0.106 -> 555,220 params
+    [seq:hrank>activation>lamp r4] epoch 1/1 loss=2.062 val_acc=0.4632
+  [seq:hrank>activation>lamp] round 5: ratio 0.106 -> 466,866 params
+    [seq:hrank>activation>lamp r5] epoch 1/1 loss=2.247 val_acc=0.4827
+  [seq:hrank>activation>lamp] round 6: ratio 0.106 -> 395,542 params
+    [seq:hrank>activation>lamp r6] epoch 1/1 loss=2.112 val_acc=0.4610
+  [seq:hrank>activation>lamp] round 7: ratio 0.142 -> 316,391 params
+    [seq:hrank>activation>lamp r7] epoch 1/1 loss=2.329 val_acc=0.4242
+  [seq:hrank>activation>lamp] round 1: ratio 0.191 -> 253,019 params
+    [seq:hrank>activation>lamp r1] epoch 1/1 loss=1.577 val_acc=0.4697
+  [seq:hrank>activation>lamp] round 2: ratio 0.157 -> 201,755 params
+    [seq:hrank>activation>lamp r2] epoch 1/1 loss=2.173 val_acc=0.4913
+  [seq:hrank>activation>lamp] round 3: ratio 0.161 -> 161,336 params
+    [seq:hrank>activation>lamp r3] epoch 1/1 loss=2.330 val_acc=0.4502
+  [seq:hrank>activation>lamp] round 4: ratio 0.157 -> 128,842 params
+    [seq:hrank>activation>lamp r4] epoch 1/1 loss=2.157 val_acc=0.4567
+  [seq:hrank>activation>lamp] round 5: ratio 0.165 -> 103,048 params
+    [seq:hrank>activation>lamp r5] epoch 1/1 loss=2.144 val_acc=0.4567
+  [seq:hrank>activation>lamp] round 6: ratio 0.100 -> 89,562 params
+    [seq:hrank>activation>lamp r6] epoch 1/1 loss=2.466 val_acc=0.4524
+    [seq:hrank>activation>lamp ft] epoch 1/10 loss=2.221 val_acc=0.4697 <- best
+    [seq:hrank>activation>lamp ft] epoch 2/10 loss=1.943 val_acc=0.3896
+    [seq:hrank>activation>lamp ft] epoch 3/10 loss=1.897 val_acc=0.4372
+    [seq:hrank>activation>lamp ft] epoch 4/10 loss=2.050 val_acc=0.4134
+    [seq:hrank>activation>lamp ft] epoch 5/10 loss=2.338 val_acc=0.4177
+    [seq:hrank>activation>lamp ft] epoch 6/10 loss=1.719 val_acc=0.5130 <- best
+    [seq:hrank>activation>lamp ft] epoch 7/10 loss=1.862 val_acc=0.5368 <- best
+    [seq:hrank>activation>lamp ft] epoch 8/10 loss=1.968 val_acc=0.5303
+    [seq:hrank>activation>lamp ft] epoch 9/10 loss=2.061 val_acc=0.5238
+    [seq:hrank>activation>lamp ft] epoch 10/10 loss=1.917 val_acc=0.5173
+    [seq:hrank>activation>lamp ft] Reloaded best checkpoint from training (val_acc=0.5368)
+  -> seq:hrank>activation>lamp: params=89,562  val=0.5368  test=0.4913
+
+=== ens:lamp+activation+hrank ===
+  [ens:lamp+activation+hrank] round 1: ratio 0.106 -> 3,299,304 params
+    [ens:lamp+activation+hrank r1] epoch 1/1 loss=0.895 val_acc=0.7316
+  [ens:lamp+activation+hrank] round 2: ratio 0.106 -> 2,709,183 params
+    [ens:lamp+activation+hrank r2] epoch 1/1 loss=1.014 val_acc=0.7251
+  [ens:lamp+activation+hrank] round 3: ratio 0.106 -> 2,229,911 params
+    [ens:lamp+activation+hrank r3] epoch 1/1 loss=1.081 val_acc=0.7056
+  [ens:lamp+activation+hrank] round 4: ratio 0.106 -> 1,838,759 params
+    [ens:lamp+activation+hrank r4] epoch 1/1 loss=1.256 val_acc=0.6775
+  [ens:lamp+activation+hrank] round 5: ratio 0.106 -> 1,519,080 params
+    [ens:lamp+activation+hrank r5] epoch 1/1 loss=1.367 val_acc=0.6558
+  [ens:lamp+activation+hrank] round 6: ratio 0.106 -> 1,261,134 params
+    [ens:lamp+activation+hrank r6] epoch 1/1 loss=1.322 val_acc=0.6494
+  [ens:lamp+activation+hrank] round 7: ratio 0.106 -> 1,046,508 params
+    [ens:lamp+activation+hrank r7] epoch 1/1 loss=1.659 val_acc=0.6277
+  [ens:lamp+activation+hrank] round 8: ratio 0.106 -> 871,933 params
+    [ens:lamp+activation+hrank r8] epoch 1/1 loss=2.063 val_acc=0.5952
+  [ens:lamp+activation+hrank] round 9: ratio 0.106 -> 732,244 params
+    [ens:lamp+activation+hrank r9] epoch 1/1 loss=1.930 val_acc=0.5455
+  [ens:lamp+activation+hrank] round 10: ratio 0.106 -> 612,854 params
+    [ens:lamp+activation+hrank r10] epoch 1/1 loss=1.941 val_acc=0.5108
+  [ens:lamp+activation+hrank] round 11: ratio 0.106 -> 514,654 params
+    [ens:lamp+activation+hrank r11] epoch 1/1 loss=2.249 val_acc=0.4199
+  [ens:lamp+activation+hrank] round 12: ratio 0.106 -> 432,197 params
+    [ens:lamp+activation+hrank r12] epoch 1/1 loss=2.978 val_acc=0.4091
+  [ens:lamp+activation+hrank] round 13: ratio 0.106 -> 367,405 params
+    [ens:lamp+activation+hrank r13] epoch 1/1 loss=1.826 val_acc=0.4307
+  [ens:lamp+activation+hrank] round 14: ratio 0.106 -> 312,023 params
+    [ens:lamp+activation+hrank r14] epoch 1/1 loss=2.545 val_acc=0.4481
+  [ens:lamp+activation+hrank] round 15: ratio 0.106 -> 266,171 params
+    [ens:lamp+activation+hrank r15] epoch 1/1 loss=2.468 val_acc=0.4286
+  [ens:lamp+activation+hrank] round 16: ratio 0.106 -> 227,998 params
+    [ens:lamp+activation+hrank r16] epoch 1/1 loss=1.999 val_acc=0.4134
+  [ens:lamp+activation+hrank] round 17: ratio 0.106 -> 196,697 params
+    [ens:lamp+activation+hrank r17] epoch 1/1 loss=2.456 val_acc=0.4134
+  [ens:lamp+activation+hrank] round 18: ratio 0.106 -> 169,536 params
+    [ens:lamp+activation+hrank r18] epoch 1/1 loss=2.024 val_acc=0.3896
+  [ens:lamp+activation+hrank] round 19: ratio 0.106 -> 146,062 params
+    [ens:lamp+activation+hrank r19] epoch 1/1 loss=2.034 val_acc=0.3939
+  [ens:lamp+activation+hrank] round 20: ratio 0.106 -> 126,654 params
+    [ens:lamp+activation+hrank r20] epoch 1/1 loss=2.172 val_acc=0.4026
+  [ens:lamp+activation+hrank] round 21: ratio 0.106 -> 110,511 params
+    [ens:lamp+activation+hrank r21] epoch 1/1 loss=2.455 val_acc=0.3874
+  [ens:lamp+activation+hrank] round 22: ratio 0.161 -> 89,524 params
+    [ens:lamp+activation+hrank r22] epoch 1/1 loss=2.499 val_acc=0.3528
+    [ens:lamp+activation+hrank ft] epoch 1/10 loss=2.282 val_acc=0.3810 <- best
+    [ens:lamp+activation+hrank ft] epoch 2/10 loss=2.013 val_acc=0.3312
+    [ens:lamp+activation+hrank ft] epoch 3/10 loss=2.182 val_acc=0.3961 <- best
+    [ens:lamp+activation+hrank ft] epoch 4/10 loss=2.360 val_acc=0.3268
+    [ens:lamp+activation+hrank ft] epoch 5/10 loss=2.021 val_acc=0.3918
+    [ens:lamp+activation+hrank ft] epoch 6/10 loss=2.105 val_acc=0.3831
+    [ens:lamp+activation+hrank ft] epoch 7/10 loss=2.188 val_acc=0.4134 <- best
+    [ens:lamp+activation+hrank ft] epoch 8/10 loss=2.202 val_acc=0.4264 <- best
+    [ens:lamp+activation+hrank ft] epoch 9/10 loss=1.774 val_acc=0.4307 <- best
+    [ens:lamp+activation+hrank ft] epoch 10/10 loss=1.858 val_acc=0.4437 <- best
+    [ens:lamp+activation+hrank ft] Reloaded best checkpoint from training (val_acc=0.4437)
+  -> ens:lamp+activation+hrank: params=89,524  val=0.4437  test=0.3853
+
+=== final fine-tune of the best run: seq:activation>hrank>lamp (val=0.5779) ===
+    [final] epoch 1/40 loss=2.031 val_acc=0.5649 <- best
+    [final] epoch 2/40 loss=2.233 val_acc=0.5628
+    [final] epoch 3/40 loss=1.907 val_acc=0.5649
+    [final] epoch 4/40 loss=1.431 val_acc=0.5519
+    [final] epoch 5/40 loss=1.712 val_acc=0.5823 <- best
+    [final] epoch 6/40 loss=2.319 val_acc=0.5584
+    [final] epoch 7/40 loss=1.541 val_acc=0.5541
+    [final] epoch 8/40 loss=1.308 val_acc=0.5346
+    [final] epoch 9/40 loss=1.599 val_acc=0.5736
+    [final] epoch 10/40 loss=1.390 val_acc=0.5108
+    [final] epoch 11/40 loss=1.777 val_acc=0.5433
+    [final] epoch 12/40 loss=1.547 val_acc=0.5823
+    [final] epoch 13/40 loss=1.393 val_acc=0.5693
+    [final] epoch 14/40 loss=1.724 val_acc=0.5649
+    [final] epoch 15/40 loss=1.526 val_acc=0.5368
+    [final] epoch 16/40 loss=1.769 val_acc=0.5866 <- best
+    [final] epoch 17/40 loss=1.783 val_acc=0.5693
+    [final] epoch 18/40 loss=1.144 val_acc=0.5714
+    [final] epoch 19/40 loss=1.387 val_acc=0.5433
+    [final] epoch 20/40 loss=1.463 val_acc=0.5714
+    [final] epoch 21/40 loss=1.359 val_acc=0.5779
+    [final] epoch 22/40 loss=1.542 val_acc=0.5801
+    [final] epoch 23/40 loss=1.385 val_acc=0.5736
+    [final] epoch 24/40 loss=1.353 val_acc=0.5736
+    [final] epoch 25/40 loss=1.419 val_acc=0.5758
+    [final] epoch 26/40 loss=1.898 val_acc=0.5649
+    [final] epoch 27/40 loss=1.136 val_acc=0.5823
+    [final] epoch 28/40 loss=1.495 val_acc=0.5866
+    [final] epoch 29/40 loss=1.530 val_acc=0.5736
+    [final] epoch 30/40 loss=1.217 val_acc=0.5736
+    [final] epoch 31/40 loss=0.980 val_acc=0.5758
+    [final] epoch 32/40 loss=1.484 val_acc=0.5823
+    [final] epoch 33/40 loss=1.631 val_acc=0.5823
+    [final] epoch 34/40 loss=1.142 val_acc=0.5736
+    [final] epoch 35/40 loss=1.825 val_acc=0.5671
+    [final] epoch 36/40 loss=1.399 val_acc=0.5671
+    [final] epoch 37/40 loss=1.293 val_acc=0.5779
+    [final] epoch 38/40 loss=1.382 val_acc=0.5693
+    [final] epoch 39/40 loss=1.090 val_acc=0.5693
+    [final] epoch 40/40 loss=1.334 val_acc=0.5714
+    [final] Reloaded best checkpoint from training (val_acc=0.5866)
+
+Final model - TEST classification report:
+              precision    recall  f1-score   support
+
+    Bacteria     0.7901    0.8649    0.8258        74
+       Fungi     0.5047    0.5347    0.5192       101
+     Healthy     0.3261    0.5172    0.4000        29
+    Nematode     0.7692    0.7692    0.7692        13
+        Pest     0.4828    0.2667    0.3436       105
+ Phytopthora     0.4800    0.6000    0.5333        60
+       Virus     0.6585    0.6750    0.6667        80
+
+    accuracy                         0.5649       462
+   macro avg     0.5731    0.6040    0.5797       462
+weighted avg     0.5651    0.5649    0.5553       462
+
+Per-class accuracy:
+  Bacteria        64/74 = 0.8649
+  Fungi           54/101 = 0.5347
+  Healthy         15/29 = 0.5172
+  Nematode        10/13 = 0.7692
+  Pest            28/105 = 0.2667
+  Phytopthora     36/60 = 0.6000
+  Virus           54/80 = 0.6750
+Saved prune_results/final_pruned.pth (state_dict) and prune_results/final_pruned_module.pt (full module)
+
+run                                   params   val acc  test acc
+teacher (unpruned)                 4,029,413    0.8398    0.8355
+seq:activation>hrank>lamp             89,565    0.5779    0.5303
+single:lamp                           89,993    0.5693    0.5736
+seq:hrank>lamp>activation             89,734    0.5693    0.5866
+seq:lamp>activation>hrank             89,917    0.5649    0.5476
+seq:activation>lamp>hrank             89,949    0.5476    0.4740
+seq:lamp>hrank>activation             89,917    0.5390    0.4935
+seq:hrank>activation>lamp             89,562    0.5368    0.4913
+single:activation                     89,524    0.5195    0.4978
+single:hrank                          89,524    0.4502    0.4048
+single:taylor                         89,524    0.4459    0.4156
+ens:lamp+activation+hrank             89,524    0.4437    0.3853
+single:magnitude                      89,524    0.3939    0.3571
+FINAL (seq:activation>hrank>lamp)     89,565    0.5866    0.5649   test with flip-TTA: 0.6126
+[2026-11-15 01:50:59] prune_pipeline.py finished (exit code 0); final model written

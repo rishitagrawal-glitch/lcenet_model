@@ -1,0 +1,101 @@
+{
+  "config": {
+    "ckpt": "best_model_final_new.pth",
+    "budget": 90000,
+    "split": "group",
+    "res": 224,
+    "step_ratio": 0.2,
+    "ft_round": 1,
+    "ft_rank": 10,
+    "lr": 0.003,
+    "lr_round": 0.001,
+    "limit": null,
+    "seed": 0
+  },
+  "runs": {
+    "single:magnitude": {
+      "params": 89524,
+      "val": 0.3939393939393939,
+      "test": 0.35714285714285715,
+      "file": "prune_results\\single_magnitude.pt"
+    },
+    "single:hrank": {
+      "params": 89524,
+      "val": 0.45021645021645024,
+      "test": 0.40476190476190477,
+      "file": "prune_results\\single_hrank.pt"
+    },
+    "single:activation": {
+      "params": 89524,
+      "val": 0.5194805194805194,
+      "test": 0.49783549783549785,
+      "file": "prune_results\\single_activation.pt"
+    },
+    "single:lamp": {
+      "params": 89993,
+      "val": 0.5692640692640693,
+      "test": 0.5735930735930735,
+      "file": "prune_results\\single_lamp.pt"
+    },
+    "single:taylor": {
+      "params": 89524,
+      "val": 0.4458874458874459,
+      "test": 0.4155844155844156,
+      "file": "prune_results\\single_taylor.pt"
+    },
+    "seq:lamp>activation>hrank": {
+      "params": 89917,
+      "val": 0.564935064935065,
+      "test": 0.5476190476190477,
+      "file": "prune_results\\seq_lamp-activation-hrank.pt"
+    },
+    "seq:lamp>hrank>activation": {
+      "params": 89917,
+      "val": 0.538961038961039,
+      "test": 0.4935064935064935,
+      "file": "prune_results\\seq_lamp-hrank-activation.pt"
+    },
+    "seq:activation>lamp>hrank": {
+      "params": 89949,
+      "val": 0.5476190476190477,
+      "test": 0.474025974025974,
+      "file": "prune_results\\seq_activation-lamp-hrank.pt"
+    },
+    "seq:activation>hrank>lamp": {
+      "params": 89565,
+      "val": 0.577922077922078,
+      "test": 0.5303030303030303,
+      "file": "prune_results\\seq_activation-hrank-lamp.pt"
+    },
+    "seq:hrank>lamp>activation": {
+      "params": 89734,
+      "val": 0.5692640692640693,
+      "test": 0.5865800865800865,
+      "file": "prune_results\\seq_hrank-lamp-activation.pt"
+    },
+    "seq:hrank>activation>lamp": {
+      "params": 89562,
+      "val": 0.5367965367965368,
+      "test": 0.49134199134199136,
+      "file": "prune_results\\seq_hrank-activation-lamp.pt"
+    },
+    "ens:lamp+activation+hrank": {
+      "params": 89524,
+      "val": 0.44372294372294374,
+      "test": 0.3852813852813853,
+      "file": "prune_results\\ens_lamp-activation-hrank.pt"
+    }
+  },
+  "teacher": {
+    "params": 4029413,
+    "val": 0.8398268398268398,
+    "test": 0.8354978354978355
+  },
+  "final": {
+    "base": "seq:activation>hrank>lamp",
+    "params": 89565,
+    "val": 0.5865800865800865,
+    "test": 0.564935064935065,
+    "test_tta": 0.6125541125541125
+  }
+}
