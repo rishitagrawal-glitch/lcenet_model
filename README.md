@@ -1,14 +1,11 @@
 # Deep-Dive Technical Report: Modern Structured Pruning (DepGraph & HRank) and Multi-Technique Combination Pipeline for LCE-Net
 
-**Author / Engineering Team:** Antigravity AI Engineering  
 **Project:** LCE-Net Structured Compression for Plant Disease Diagnosis  
 **Target Model:** `EfficientNet_CBAM` (LCE-Net)  
 **Dataset:** 7 Disease Classes (`Bacteria`, `Fungi`, `Healthy`, `Nematode`, `Pest`, `Phytopthora`, `Virus`)  
-**Hardware Accelerator:** NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM, CUDA 12.6)  
-**Frameworks:** PyTorch 2.14, Torch-Pruning 1.6.0  
-**Date:** November 14, 2026  
 
----
+**Frameworks:** PyTorch 2.14, Torch-Pruning 1.6.0  
+
 
 ## 1. Executive Summary
 
