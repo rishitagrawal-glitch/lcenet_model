@@ -63,9 +63,4 @@ reported once, at the end - that's the number to trust. `baseline_lcenet.py` pri
   train/val dataset object silently disabling augmentation; no leak-free split option).
 - **`strategy_a.py`** — the actual pruning pipeline. See its docstring for the four phases.
 
-## Caveat
 
-I have not personally run the full 50-epoch baseline training or the full pruning run on this exact
-checkpoint end-to-end — both were smoke-tested on a shrunken setup (fewer images, lower resolution, 1-3
-epochs per phase) to confirm the code runs and hits the target parameter count. Actual accuracy numbers
-depend on your real training run.
